@@ -1,16 +1,41 @@
-# phonebook
+# Agenda de Contatos
 
-A new Flutter project.
+Aplicativo de agenda desenvolvido em **Flutter** para cadastrar contatos com foto, e-mail e telefone, salvos localmente em banco de dados SQLite.
 
-## Getting Started
+Projeto desenvolvido durante os estudos de Flutter, colocando em prática CRUD completo, banco de dados local e navegação entre telas.
 
-This project is a starting point for a Flutter application.
+## Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- **Cadastrar e editar contatos** com nome, e-mail, telefone e foto escolhida da galeria
+- **Lista de contatos** em cartões com foto, nome, e-mail e telefone
+- **Ordenar a lista** de A–Z ou de Z–A pelo menu da tela inicial
+- **Ligar para o contato** tocando nele e escolhendo a opção "Ligar", que abre o discador do aparelho
+- **Remover deslizando** o contato para o lado, com opção de **desfazer** a remoção
+- **Confirmação ao sair sem salvar**: se houver alterações não salvas, o app pergunta se deseja descartá-las
+- **Persistência local** em banco de dados SQLite no próprio aparelho
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tecnologias
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- [Flutter](https://flutter.dev) / Dart
+- `sqflite` — banco de dados SQLite local
+- `image_picker` — escolha da foto na galeria
+- `url_launcher` — abertura do discador para ligar
+- `path` — montagem do caminho do banco de dados
+
+## Como rodar
+
+Pré-requisito: [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado.
+
+```bash
+git clone https://github.com/obrunobsilva/phonebook.git
+cd phonebook
+flutter pub get
+flutter run
+```
+
+## Autor
+
+Desenvolvido por **Bruno Silva** — Flutter Developer | AI Engineer.
+
+- Instagram: [@obrunobsilva](https://instagram.com/obrunobsilva)
+- LinkedIn: [@obrunobsilva](https://www.linkedin.com/in/obrunobsilva)
